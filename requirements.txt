@@ -1,1 +1,2 @@
 # no extra dependencies -- uses ctx.http (imperal_sdk) only
+imperal-sdk>=6.21.0
